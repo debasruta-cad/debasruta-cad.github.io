@@ -3,85 +3,128 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Debasruta Manna, mechanical CAD designer</title>
-<meta name="claude:search" content="Portfolio of Debasruta Manna, a mechanical CAD/CAM designer. It shows skills, software, experience, projects, education and contact details in an engineering drawing sheet style.">
-<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;600&family=Barlow+Condensed:wght@600;700&display=swap" rel="stylesheet">
+<title>Debasruta Manna, mechanical design engineer</title>
+<meta name="claude:search" content="Personal portfolio of Debasruta Manna, a mechanical engineer working toward CAD/CAM design roles. Tabs show a profile, projects, experience, skills, education and contact details, styled like an engineering drawing sheet.">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500&family=Saira+Semi+Condensed:wght@600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#eef2f5;--ink:#14263d;--line:#8fa3b8;--blue:#1757a6;--red:#b3392f;--sheet:#fff;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0d2440;--ink:#e8f1fb;--line:#4d7099;--blue:#8cc4ff;--red:#ff9c8f;--sheet:#12305a;color-scheme:dark}}
-:root[data-theme="dark"]{--bg:#0d2440;--ink:#e8f1fb;--line:#4d7099;--blue:#8cc4ff;--red:#ff9c8f;--sheet:#12305a;color-scheme:dark}
+:root{--bg:#eef2f5;--card:#fff;--ink:#132b40;--soft:#4d6477;--line:#b9c8d4;--blue:#1256a0;--on:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0d2033;--card:#132a41;--ink:#e8f1f8;--soft:#a5bccf;--line:#32516d;--blue:#7cc0ff;--on:#082038;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0d2033;--card:#132a41;--ink:#e8f1f8;--soft:#a5bccf;--line:#32516d;--blue:#7cc0ff;--on:#082038;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
 *{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 Barlow,system-ui,sans-serif}
-main{max-width:860px;margin:16px auto;background:var(--sheet);border:2px solid var(--ink);outline:1px solid var(--line);outline-offset:6px;width:calc(100% - 28px)}
-section,header{padding:28px clamp(18px,5vw,48px);border-bottom:1px solid var(--line)}
-h1,h2,h3{font-family:'Barlow Condensed','Arial Narrow',sans-serif;line-height:1.1;margin:0}
-h1{font-size:clamp(3rem,13vw,6rem)}
-h2{font-size:2rem;color:var(--blue);margin-bottom:16px}
-h3{font-size:1.35rem}
-header{background-image:linear-gradient(var(--line) 1px,transparent 1px),linear-gradient(90deg,var(--line) 1px,transparent 1px);background-size:32px 32px;background-color:var(--sheet);position:relative}
-header::before{content:"";position:absolute;inset:0;background:var(--sheet);opacity:.85}
-header>*{position:relative}
-.dim{height:14px;margin:10px 0 18px;border:solid var(--red);border-width:0 2px;background:linear-gradient(var(--red),var(--red)) center/100% 1px no-repeat}
-a{color:var(--blue)}
-a:focus-visible{outline:3px solid var(--red);outline-offset:2px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btns a{border:2px solid var(--blue);padding:8px 16px;text-decoration:none;font-weight:600}
-dl{display:grid;grid-template-columns:minmax(110px,1fr) 3fr;margin:0;border-top:1px solid var(--line)}
-dt,dd{margin:0;padding:10px 8px;border-bottom:1px solid var(--line)}
-dt{font-weight:600;border-right:1px solid var(--line)}
-article+article{margin-top:24px}
-.when{color:var(--red);font-weight:600;margin:2px 0}
-ul{padding-left:20px;margin:8px 0}
-footer{padding:28px clamp(18px,5vw,48px);overflow-wrap:anywhere}
+body{margin:0;background:var(--bg) linear-gradient(var(--line) 1px,transparent 1px) 0 0/100% 32px;color:var(--ink);font:16px/1.65 'IBM Plex Sans',Arial,sans-serif}
+.sheet{max-width:920px;margin:24px auto;background:var(--card);border:2px solid var(--ink)}
+header,section{padding:clamp(20px,5vw,48px)}
+h1,h2,h3{font-family:'Saira Semi Condensed',Arial,sans-serif;line-height:1.15;margin:0 0 10px}
+h1{font-size:clamp(2.6rem,9vw,5rem)}h2{font-size:2rem}h3{font-size:1.3rem}
+.dim{border-top:1px solid var(--blue);position:relative;margin:4px 0 20px;height:9px;border-inline:1px solid var(--blue);border-top:0;background:linear-gradient(var(--blue),var(--blue)) center/100% 1px no-repeat}
+.btn{display:inline-block;padding:9px 18px;margin:6px 8px 0 0;border:2px solid var(--blue);color:var(--blue);text-decoration:none;font-weight:500}
+.btn.main{background:var(--blue);color:var(--on)}
+nav{position:sticky;top:env(safe-area-inset-top,0px);display:flex;flex-wrap:wrap;background:var(--card);border-block:2px solid var(--ink)}
+nav a{flex:1 1 110px;text-align:center;padding:11px;color:var(--ink);text-decoration:none;font-weight:500}
+nav a[aria-current]{background:var(--blue);color:var(--on)}
+a:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+a{color:var(--blue);overflow-wrap:anywhere}
+section[hidden]{display:none}
+.item{border-left:3px solid var(--blue);padding-left:18px;margin:0 0 28px}
+.item p{margin:0;color:var(--soft)}
+dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+dl div{background:var(--card);padding:16px}dt{font-weight:500;color:var(--blue)}dd{margin:0}
+footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;border-top:2px solid var(--ink);padding:12px 24px;color:var(--soft)}
+header{display:flex;flex-wrap:wrap;gap:24px;align-items:center;background:#0f3558;color:#fff}
+header>div:first-child{flex:1 1 360px}header .btn{color:#fff;border-color:#fff;border-radius:4px}header .btn.main{background:#ffb627;border-color:#ffb627;color:#0f2338}
+header svg{width:min(240px,60vw);margin:auto;fill:none;stroke:#bfe0ff;stroke-width:1.5}
+header .dim{background-image:linear-gradient(#ffb627,#ffb627);border-color:#ffb627}
+nav{gap:6px;padding:8px;z-index:2}nav a{border:1px solid var(--line);border-radius:6px;transition:background .2s}nav a:hover{border-color:var(--blue)}
+nav a span{display:block;font-size:1.3rem;line-height:1.2}
+.item{border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:6px;padding:18px}
+.item img,.item>svg{display:block;width:100%;max-height:320px;object-fit:contain;margin-bottom:12px}
+.item>svg{height:150px;fill:none;stroke:var(--blue);stroke-width:2}
+.tools{position:fixed;right:14px;bottom:0;margin-bottom:calc(14px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;z-index:3}
+button,.file{font:inherit;padding:8px 14px;border-radius:6px;border:2px solid var(--blue);background:var(--card);color:var(--ink);cursor:pointer}
+[contenteditable]{outline:2px dashed #ffb627;outline-offset:3px}[hidden]{display:none!important}
 </style>
 </head>
 <body>
-<main>
+<div class="sheet">
 <header>
+<div>
 <h1>Debasruta Manna</h1>
-<div class="dim" aria-hidden="true"></div>
-<h3>Mechanical CAD/CAM designer</h3>
-<p>I’m a mechanical engineer (B.Tech and Diploma) who works with engineering drawings, 3D CAD modelling, GD&amp;T and basic CNC. I’m looking for a Junior Designer CAD/CAM role where I can deliver accurate designs and efficient machining outputs.</p>
-<div class="btns"><a href="#projects">See projects</a><a href="#contact">Contact me</a></div>
+<div class="dim"></div>
+<h3>Mechanical design engineer, CAD/CAM</h3>
+<p>3D modelling, engineering drawings, GD&amp;T and CNC basics, backed by shop-floor and project experience.</p>
+<a class="btn main" href="#projects">View projects</a><a class="btn" href="#contact">Contact me</a>
+</div>
+<svg viewBox="-100 -100 200 200" role="img" aria-label="Gear drawing"><path id="gear"/><circle r="42"/><circle r="16"/><path d="M-95 0H95M0-95V95" stroke-dasharray="12 4 2 4"/></svg>
 </header>
-<section>
-<h2>Skills</h2>
-<dl>
-<dt>Software</dt><dd>SolidWorks, Creo, CATIA, AutoCAD, NC Launch, MS Excel, Word, PowerPoint</dd>
-<dt>Design</dt><dd>3D CAD modelling, 2D drafting, drawing interpretation, GD&amp;T</dd>
-<dt>Manufacturing</dt><dd>Basic CNC programming (G-code, M-code), CNC simulation, CNC drilling and grinding, forging fundamentals</dd>
-<dt>Measurement</dt><dd>Vernier caliper, micrometer, dial gauge, run-out checking, basic quality inspection</dd>
-<dt>Quality</dt><dd>5S, Kaizen, SOP compliance, technical documentation, BOM preparation</dd>
-</dl>
-</section>
-<section id="projects">
-<h2>Projects</h2>
-<article><h3>V6 engine assembly</h3><p class="when">2026, team project with Sayan Bhakta</p><p>We assembled a V6 engine, applying assembly sequence planning and component fitment.</p></article>
-<article><h3>Iron bar hardening</h3><p class="when">2019</p><p>Converted a 12 × 100 mm soft iron bar into a hardened circular shape using heat treatment.</p></article>
-</section>
-<section>
-<h2>Experience</h2>
-<article><h3>Mechanical Engineer, Sagar Tech Engineers and Contractors</h3><p class="when">Aug 2025 to Aug 2026, Jharkhand</p>
-<ul><li>Executed mechanical projects to engineering drawings and specifications.</li><li>Prepared bills of materials and standard operating procedures.</li><li>Led a team, allocating manpower and tasks to meet schedules.</li><li>Improved reporting practices, cutting reporting time by at least 20%.</li></ul></article>
-<article><h3>Diploma Apprentice Trainee, Mahindra CIE</h3><p class="when">Feb 2021 to Feb 2022, Maharashtra</p>
-<ul><li>Followed SOPs and applied forging basics on the shop floor.</li><li>Inspected components and checked run-out to maintain dimensional accuracy.</li><li>Prepared Kaizen proposals and used 5S tools for problem solving.</li><li>Gained practical exposure to CNC drilling and grinding.</li></ul></article>
-</section>
-<section>
-<h2>Education and certificates</h2>
-<dl>
-<dt>Pursuing</dt><dd>Junior Designer CAD/CAM (NSQF Level 4.5), Central Tool Room &amp; Training Centre, Dunlop, Kolkata</dd>
-<dt>2022–2025</dt><dd>B.Tech in Mechanical Engineering, Bolpur Institute of Technology and Management (MAKAUT), CGPA 6.81</dd>
-<dt>2019–2021</dt><dd>Diploma in Mechanical Engineering, Malda Polytechnic (WBSCTE), CGPA 8.36</dd>
-<dt>Certificates</dt><dd>AutoCAD, L&amp;T<br>On-Time target execution as Mechanical Engineers, Sagar Tech (EMS)<br>Diploma in Data Entry Operation, Webel</dd>
-</dl>
-</section>
-<footer id="contact">
-<h2>Contact</h2>
-<p>Email: <a href="mailto:m.debasruta@gmail.com">m.debasruta@gmail.com</a><br>
-Phone: <a href="tel:+917601833166">+91-7601833166</a><br>
-LinkedIn: <a href="https://linkedin.com/in/debasruta-manna-h33166" target="_blank" rel="noopener">linkedin.com/in/debasruta-manna-h33166</a></p>
-</footer>
+<nav aria-label="Sections"><a href="#about"><span aria-hidden="true">◉</span>About</a><a href="#projects"><span aria-hidden="true">⚙</span>Projects</a><a href="#experience"><span aria-hidden="true">▣</span>Experience</a><a href="#skills"><span aria-hidden="true">✦</span>Skills</a><a href="#education"><span aria-hidden="true">▲</span>Education</a><a href="#contact"><span aria-hidden="true">✉</span>Contact</a></nav>
+<main>
+<section data-t="about"><h2>About me</h2>
+<p>I hold a B.Tech and a Diploma in Mechanical Engineering, and I am currently training as a Junior Designer CAD/CAM (NSQF Level 4.5) at the Central Tool Room &amp; Training Centre, Kolkata.</p>
+<p>I work with precision measurement, SOP compliance, Kaizen and project execution from drawings. I am seeking a Junior Designer CAD/CAM role where I can deliver accurate designs and efficient machining output.</p><div><strong>Design software:</strong> SolidWorks, AutoCAD, Creo</div></section>
+<section data-t="projects"><h2>Projects</h2>
+<div class="item"><svg viewBox="0 0 300 150" role="img" aria-label="Schematic of a V6 cylinder layout"><path d="M150 125L80 35l30-23 55 71M150 125l70-90-30-23-55 71"/><circle cx="150" cy="120" r="20"/><path d="M93 30l45 57M207 30l-45 57" stroke-dasharray="14 8"/></svg><h3>V6 engine assembly, 2026</h3><p>Team project with Sayan Bhakta. We assembled a V6 engine, applying assembly sequence planning and component fitment.</p></div>
+<div class="item"><h3>Iron bar hardening, 2019</h3><p>Converted a 12 × 100 mm soft iron bar into a hardened circular shape using heat treatment.</p></div><div id="extra"></div><button id="add" hidden>Add project</button></section>
+<section data-t="experience"><h2>Experience</h2>
+<div class="item"><h3>Mechanical Engineer, Sagar Tech Engineers and Contractors</h3><p>Jharkhand, August 2025 to August 2026</p>
+<ul><li>Executed mechanical projects to engineering drawings and specifications.</li><li>Prepared bills of materials and standard operating procedures.</li><li>Led a team, allocating manpower and tasks to meet schedules.</li><li>Cut reporting time by at least 20% with better reporting practices.</li></ul></div>
+<div class="item"><h3>Diploma Apprentice Trainee, Mahindra CIE</h3><p>Maharashtra, February 2021 to February 2022</p>
+<ul><li>Inspected components with Vernier caliper, micrometer and dial gauge, including run-out checks.</li><li>Followed SOPs for forging operations and gained CNC drilling and grinding exposure.</li><li>Prepared Kaizen proposals and applied 5S tools to problem solving.</li></ul></div></section>
+<section data-t="skills"><h2>Skills</h2><dl>
+<div><dt>Design software</dt><dd>SolidWorks, Creo, CATIA, AutoCAD</dd></div>
+<div><dt>CAD/CAM design</dt><dd>3D modelling, 2D drafting, drawing interpretation, GD&amp;T</dd></div>
+<div><dt>CNC and manufacturing</dt><dd>G-code and M-code basics, NC Launch simulation, drilling, grinding, forging fundamentals</dd></div>
+<div><dt>Inspection</dt><dd>Vernier caliper, micrometer, dial gauge, run-out checking, basic quality inspection</dd></div>
+<div><dt>Quality and process</dt><dd>5S, Kaizen, SOP compliance, technical documentation, BOM preparation</dd></div>
+<div><dt>Office tools</dt><dd>Excel, Word, PowerPoint</dd></div></dl></section>
+<section data-t="education"><h2>Education</h2>
+<div class="item"><h3>Junior Designer CAD/CAM, NSQF Level 4.5</h3><p>CTTC, Dunlop, Kolkata. In progress.</p></div>
+<div class="item"><h3>B.Tech in Mechanical Engineering</h3><p>Bolpur Institute of Technology and Management, MAKAUT. 2022 to 2025, CGPA 6.81.</p></div>
+<div class="item"><h3>Diploma in Mechanical Engineering</h3><p>Malda Polytechnic, WBSCTE. 2019 to 2021, CGPA 8.36.</p></div>
+<h2>Certifications</h2><ul><li>AutoCAD Certification, L&amp;T</li><li>On-Time target execution as Mechanical Engineers, Sagar Tech Engineers and Contractors (EMS)</li><li>Diploma in Data Entry Operation, Webel</li></ul></section>
+<section data-t="contact"><h2>Contact</h2><p>I am open to Junior Designer CAD/CAM opportunities.</p><dl>
+<div><dt>Email</dt><dd><a href="mailto:m.debasruta@gmail.com">m.debasruta@gmail.com</a></dd></div>
+<div><dt>Phone</dt><dd><a href="tel:+917601833166">+91 76018 33166</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/debasruta-manna-h33166" target="_blank" rel="noopener">debasruta-manna-h33166</a></dd></div></dl></section>
 </main>
+<footer><span>Debasruta Manna</span><span>Kolkata, India</span></footer>
+</div>
+<div class="tools"><span id="msg" role="status"></span><button id="edit" hidden>Edit page</button></div>
+<script>
+const S=[...document.querySelectorAll('section')],L=[...document.querySelectorAll('nav a')];
+function show(){const h=location.hash.slice(1),t=S.some(s=>s.dataset.t===h)?h:'about';
+S.forEach(s=>s.hidden=s.dataset.t!==t);
+L.forEach(a=>a.hash==='#'+t?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'))}
+addEventListener('hashchange',show);show();
+
+let p='';for(let i=0;i<64;i++){const a=i/64*Math.PI*2,r=i%4<2?80:68;p+=(i?'L':'M')+(r*Math.cos(a)).toFixed(1)+' '+(r*Math.sin(a)).toFixed(1)}
+gear.setAttribute('d',p+'Z');
+const T=[...document.querySelectorAll('header h1,header h3,header p,main h2,main h3,main p,main li,main dd')];
+const P=[...document.querySelectorAll('[data-t=projects]>.item')];
+let data={text:{},img:{},extra:[]},on=false,db,assets,owner=false;
+const $=(t,c)=>{const e=document.createElement(t);if(c)e.textContent=c;return e};
+async function save(){try{await db.doc('site/content').set(data);msg.textContent='Saved'}catch(e){msg.textContent='Not saved, try again'}}
+function editable(e,v,set){e.textContent=v;if(on){e.contentEditable='plaintext-only';e.onblur=()=>{set(e.textContent);save()}}else{e.removeAttribute('contenteditable');e.onblur=null}}
+function picture(box,key){box.querySelectorAll('img,.file').forEach(x=>x.remove());const id=data.img[key];
+const art=box.querySelector(':scope>svg');if(art)art.style.display=id?'none':'';
+if(id){const i=$('img');i.src='/_blob/'+id;i.alt='Project picture';box.prepend(i)}
+if(on&&assets){const l=$('label','Add or replace picture ');l.className='file';const f=$('input');f.type='file';f.accept='image/*';l.append(f);box.append(l);
+f.onchange=async()=>{try{msg.textContent='Uploading';data.img[key]=(await assets.upload(f.files[0])).id;await save();draw()}catch(e){msg.textContent=e.message}}}}
+function draw(){T.forEach((e,i)=>{editable(e,data.text[i]??e.textContent,v=>{data.text[i]=v;const a=e.querySelector('a')});
+const v=e.textContent.trim();if(!on&&e.matches('dd')&&v.includes('@')){const a=$('a',v);a.href='mailto:'+v;e.replaceChildren(a)}
+else if(!on&&e.matches('dd')&&/^\+[\d ]+$/.test(v)){const a=$('a',v);a.href='tel:'+v.replace(/ /g,'');e.replaceChildren(a)}
+else if(!on&&e.matches('dd')&&v.startsWith('debasruta-manna')){const a=$('a',v);a.href='https://www.linkedin.com/in/'+encodeURIComponent(v);a.target='_blank';a.rel='noopener';e.replaceChildren(a)}});
+P.forEach((b,i)=>picture(b,'p'+i));
+extra.replaceChildren(...data.extra.map(x=>{const b=$('div'),h=$('h3'),d=$('p');b.className='item';b.append(h,d);editable(h,x.t,v=>x.t=v);editable(d,x.d,v=>x.d=v);picture(b,x.k);
+if(on){const r=$('button','Remove project');r.onclick=()=>{data.extra=data.extra.filter(y=>y!==x);save();draw()};b.append(r)}return b}));
+add.hidden=!on;edit.textContent=on?'Done editing':'Edit page'}
+edit.onclick=()=>{on=!on;msg.textContent='';draw()};
+add.onclick=()=>{data.extra.push({k:'x'+Date.now(),t:'New project',d:'Describe your role, tools and result.'});save();draw()};
+draw();
+(async()=>{if(!window.claude)return;const u=await claude.use('user');owner=(await u?.isOwner())??false;db=await claude.use('db');if(!db)return;
+if(owner)assets=await claude.use('assets');
+db.doc('site/content').onSnapshot(n=>{if(n.exists)data={text:{},img:{},extra:[],...JSON.parse(JSON.stringify(n.data()))};
+if(!on)draw();if(owner&&!n.metadata?.fromCache)edit.hidden=false},()=>msg.textContent='Saved edits could not load')})();
+</script>
 </body>
 </html>
